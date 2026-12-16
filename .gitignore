@@ -1,0 +1,6 @@
+build/
+dist/
+data_*/
+*.db
+private.key
+__pycache__/
